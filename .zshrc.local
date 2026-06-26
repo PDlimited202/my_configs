@@ -98,8 +98,10 @@ radian_after_init_hook() {
 
     if [[ $(hostname -d) = "sns.gov" ]]; then
         . /raid/epd/spack/share/spack/setup-env.sh
+    else
+        . /home/peter/spack/share/spack/setup-env.sh
     fi
-
+    
     bindkey '^[[H' beginning-of-line  # Home key
     bindkey '^[[F' end-of-line        # End key
     bindkey '^[OH' beginning-of-line # Home again
